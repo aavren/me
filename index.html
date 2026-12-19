@@ -11,10 +11,13 @@
         font: 16px/1.65 Verdana, sans-serif;
         margin: 0;
     }
-    main { max-width: 760px; margin: 55px auto; padding: 0 24px; }
+    main { max-width: 1320px; margin: 42px auto; padding: 0 5vw; }
+    .layout { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 2fr); gap: 7vw; align-items: start; }
+    .sidebar { padding-top: 12px; }
+    @media (max-width: 800px) { .layout { display: block; } .sidebar { padding-top: 0; } }
     a { color: #a9c5e8; text-underline-offset: 3px; }
     a:hover { color: #fff; }
-    header { border-bottom: 1px solid #494b50; padding-bottom: 17px; }
+    header { padding-bottom: 17px; }
     header a { margin-right: 17px; font-size: 13px; }
     h1 { font: normal 48px Georgia, serif; margin: 35px 0 8px; color: #eee9dc; }
     h2 { font: normal 29px Georgia, serif; color: #eee9dc; margin: 36px 0 12px; }
@@ -22,12 +25,12 @@
     .intro { max-width: 560px; }
     .note { color: #a9aaa9; font-size: 13px; }
     .projects { margin-top: 20px; }
-    article { border-top: 1px solid #393c42; padding: 14px 0 18px; }
+    article { padding: 14px 0 18px; }
     article h3 { font-size: 17px; margin: 0 0 5px; }
-    article p { margin: 5px 0; max-width: 590px; }
-    .lang { font: 12px monospace; color: #b6b5a8; float: right; margin-left: 12px; }
+    article p { margin: 5px 0; max-width: 720px; }
+    .lang { font: 12px monospace; color: #b6b5a8; display: block; margin-bottom: 6px; }
     pre { background: #121419; padding: 13px 17px; font-size: 13px; overflow-x: auto; color: #c4d2b5; max-width: 370px; }
-    aside { margin: 26px 0; padding: 12px 0; border-top: 1px dashed #494b50; border-bottom: 1px dashed #494b50; font-size: 14px; }
+    aside { margin: 26px 0; padding: 12px 0; font-size: 14px; }
     footer { margin-top: 45px; font-size: 12px; color: #aaa; }
     @media (max-width: 500px) { main { margin-top: 25px; padding: 0 18px; } h1 { font-size: 39px; } .lang { float: none; display: block; margin: 0 0 5px; } }
 </style>
@@ -37,6 +40,8 @@
 <header>
     <a href="#home">home</a><a href="#projects">projects</a><a href="https://github.com/SilenLinux">github</a>
 </header>
+<div class="layout">
+<div class="sidebar">
 <section id="home" class="intro">
     <h1>hey im avren :D</h1>
     <p>im a self taught dev from germany and i spend a lot of my free time messing around with linux and making stuff</p>
@@ -44,14 +49,18 @@
     <p class="note">mostly using go, c++, qt, qml and bash atm</p>
 </section>
 <aside>currently working on <a href="https://silenlinux.org">silen linux</a> and a quickshell setup called cirrus</aside>
+<h2>contact</h2>
+<p>email: <a href="mailto:avren@silenlinux.org">avren@silenlinux.org</a><br>discord: _aavren</p>
+</div>
+<div>
 <section id="projects" class="projects">
     <h2>some things ive made</h2>
     <article>
-        <span class="lang">linux / bash / go / qt</span>
+        <span class="lang">linux, bash, go, qt</span>
         <h3><a href="https://silenlinux.org">Silen Linux</a></h3>
         <p>my own independent rolling release linux distro, probably the project ive spent the most time on</p>
         <p>it has its own package manager, package repos and installer and uses cosmic as its default desktop</p>
-        <p class="note"><a href="https://github.com/SilenLinux">source code</a> / 2.0 Event Horizon</p>
+        <p class="note"><a href="https://github.com/SilenLinux">source code</a> · 2.0 Event Horizon</p>
     </article>
     <article>
         <span class="lang">go</span>
@@ -61,20 +70,18 @@
 sudo spk get firefox</pre>
     </article>
     <article>
-        <span class="lang">qml / quickshell</span>
+        <span class="lang">qml, quickshell</span>
         <h3>Cirrus</h3>
         <p>a desktop shell im working on, mostly inspired by material 3 with a bunch of customization options planned</p>
     </article>
-    <article>
-        <span class="lang">c++ / wlroots</span>
-        <h3>SilenWM</h3>
-        <p>my wayland compositor project, something i started to learn more about how desktops actually work</p>
-    </article>
+
 </section>
 <h2>other stuff</h2>
 <p>i like experimenting with different distros, desktop environments and older computers, and im always trying to get better at programming</p>
 <p>if you wanna talk about any of my projects you can find me in the <a href="https://discord.gg/eW2AWQjXdU">silen discord</a></p>
-<footer>avren / 2026</footer>
+</div>
+</div>
+<footer>avren 2026</footer>
 </main>
 </body>
 </html>
